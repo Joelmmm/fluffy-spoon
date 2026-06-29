@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documento - Menú e Inventario</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="mobile-header-title">Montenegro Inventario</div>
+        <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <span class="hamburger-icon" id="hamburger-icon"></span>
+        </button>
+    </header>
+
+    <!-- Overlay para la barra lateral móvil -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Montenegro</h2>
+                <p>Navegación de Inventario</p>
+                <button class="sidebar-close-btn" id="sidebar-close" aria-label="Cerrar menú">&times;</button>
+            </div>
+            <nav class="sidebar-nav" id="sidebar-nav">
+                <!-- Se generará dinámicamente -->
+            </nav>
+        </aside>
+
+        <!-- Main Content Document -->
+        <div class="main-wrapper">
+            <div class="document-container">
+                <header class="doc-header">
+                    <h1>Lista de Platos, Bebidas, Vinos y Alérgenos</h1>
+                    <p>Documento de referencia interna del menú</p>
+                </header>
+
+                <main id="list-container">
+                    <!-- La estructura del documento en formato de lista se inyectará aquí -->
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de información del alérgeno -->
+    <div id="allergen-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close" aria-label="Cerrar">&times;</button>
+            <div class="modal-header">
+                <h3 id="modal-title">Alérgeno</h3>
+                <span id="modal-tag" class="tag"></span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js?v=10"></script>
+</body>
+</html>

@@ -1,0 +1,531 @@
+{
+  "alergenos": {
+    "gluten": {
+      "nombre": "Gluten",
+      "color": "#b91c1c",
+      "bg": "#fef2f2",
+      "descripcion": "Proteína que se encuentra en el trigo, la cebada, el centeno y sus derivados. Puede causar reacciones adversas severas en personas con enfermedad celíaca o sensibilidad al gluten no celíaca."
+    },
+    "crustaceos": {
+      "nombre": "Crustáceos",
+      "color": "#c2410c",
+      "bg": "#fff7ed",
+      "descripcion": "Incluye camarones, langostinos, cangrejos y jaibas. Es una de las alergias alimentarias más comunes y puede desencadenar reacciones anafilácticas graves."
+    },
+    "huevos": {
+      "nombre": "Huevos",
+      "color": "#a16207",
+      "bg": "#fefce8",
+      "descripcion": "Proteínas presentes tanto en la clara como en la yema de huevo. Frecuentemente utilizado en empanados, mayonesas, masas, salsas y repostería."
+    },
+    "pescado": {
+      "nombre": "Pescado",
+      "color": "#1d4ed8",
+      "bg": "#eff6ff",
+      "descripcion": "Proteínas de pescados de agua dulce o salada. Las reacciones pueden ser desencadenadas incluso por el vapor de cocción en personas muy sensibles."
+    },
+    "soja": {
+      "nombre": "Soja",
+      "color": "#15803d",
+      "bg": "#f0fdf4",
+      "descripcion": "Leguminosa muy presente en la cocina asiática, salsas como el teriyaki, la soya o el ponzu, y como emulsificante en diversos productos procesados."
+    },
+    "lacteos": {
+      "nombre": "Lácteos",
+      "color": "#4338ca",
+      "bg": "#eef2ff",
+      "descripcion": "Proteínas de la leche (caseína y suero) y lactosa provenientes de la vaca, cabra u oveja. Presente en quesos, mantequillas, cremas y salsas."
+    },
+    "frutos_secos": {
+      "nombre": "Frutos Secos",
+      "color": "#7e22ce",
+      "bg": "#faf5ff",
+      "descripcion": "Incluye almendras, nueces, avellanas, pistachos, etc. Se caracteriza por causar reacciones de alta gravedad con cantidades muy pequeñas."
+    },
+    "mostaza": {
+      "nombre": "Mostaza",
+      "color": "#b45309",
+      "bg": "#fef3c7",
+      "descripcion": "Semillas de mostaza o sus derivados. Se encuentra frecuentemente en aderezos, vinagretas, marinados, marinadas y salsas especiales."
+    },
+    "moluscos": {
+      "nombre": "Moluscos",
+      "color": "#be185d",
+      "bg": "#fdf2f8",
+      "descripcion": "Incluye pulpos, calamares, erizos, ostras, mejillones y almejas. Puede causar reacciones alérgicas cutáneas, digestivas o respiratorias."
+    }
+  },
+  "categorias": [
+    {
+      "nombre": "Piqueos",
+      "platos": [
+        {"nombre": "Costina al Josper", "descripcion": "Lechuga a la parrilla sobre salsa tzatziki, vinagreta de miel y almendras tostadas.", "precio": "$9.900", "alergenos": ["lacteos", "frutos_secos"]},
+        {"nombre": "Erizos Montenegro", "descripcion": "Erizos aliñado con pico de gallo y tostones de focaccia a las brasas.", "precio": "$12.900", "alergenos": ["moluscos", "gluten"]},
+        {"nombre": "Camembert a las brasas", "descripcion": "Camembert a las brasas con confitura de tomate y tostadas crujientes.", "precio": "$12.900", "alergenos": ["lacteos", "gluten"]},
+        {"nombre": "Huevos Rotos", "descripcion": "Huevos de campo fritos al ajillo con jamón serrano y patatas confitadas.", "precio": "$12.900", "alergenos": ["huevos"]},
+        {"nombre": "Ají Relleno a la parrilla", "descripcion": "Ajíes rellenos de chupe de jamón ibérico a la parrilla", "precio": "$13.500", "alergenos": ["lacteos", "gluten"]},
+        {"nombre": "Tori Ahumado", "descripcion": "Crujientes trozos de pechuga de pollo fritos con salsa bbq de tomates ahumados", "precio": "$13.500", "alergenos": ["gluten"]},
+        {"nombre": "Tartar de Salmón", "descripcion": "Tartar de salmón con láminas de palta y arroz aliñado en ponzu", "precio": "$13.900", "alergenos": ["pescado", "soja"]},
+        {"nombre": "Camarones Tempura", "descripcion": "Camarones tempura con salsa de chipotle y chile dulce.", "precio": "$14.900", "alergenos": ["crustaceos", "gluten"]},
+        {"nombre": "Rocas de Pescado", "descripcion": "Tempura de pescado blanco con emulsión de ají amarillo, leche de tigre y chalaquita", "precio": "$15.500", "alergenos": ["pescado", "gluten"]},
+        {"nombre": "Tartar de Atún", "descripcion": "Tartar de atún palta, cilantro y toque spicy, con chips de acompañamiento", "precio": "$15.900", "alergenos": ["pescado"]},
+        {"nombre": "Steak Tartar de Filete", "descripcion": "Steak Tartar de filete angus americano ahumado con chips de patata y yema curada.", "precio": "$15.900", "alergenos": ["huevos"]},
+        {"nombre": "Pork Belly al Fuego", "descripcion": "Pork Belly teriyaki , confitado con lima y cilantro.", "precio": "$16.600", "alergenos": ["soja"]},
+        {"nombre": "Roast beef", "descripcion": "Roast beef de filete Angus a la brasa con aceite de romero ahumado, mostaza y encurtido casero.", "precio": "$16.900", "alergenos": ["mostaza"]},
+        {"nombre": "Entraña Black Angus", "descripcion": "Entraña Americana Angus al carbón.", "precio": "$27.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Finger Food",
+      "platos": [
+        {"nombre": "Croquetas de costillar", "descripcion": "Croquetas de costillar ahumado y morcilla.", "precio": "$12.500", "alergenos": ["gluten", "huevos", "lacteos"]},
+        {"nombre": "Croquetas de Jamón ibérico", "descripcion": "Croquetas de jamón ibérico y alioli.", "precio": "$12.500", "alergenos": ["gluten", "huevos", "lacteos"]},
+        {"nombre": "Tabla Jamón Serrano", "descripcion": "Jamón Serrano acompañado de focaccia a las brasas y tomate aliñado al estilo español.", "precio": "$14.900", "alergenos": ["gluten"]},
+        {"nombre": "Tabla Jamón Ibérico", "descripcion": "Jamón Ibérico acompañado de focaccia a las brasas y tomate aliñado al estilo español.", "precio": "$23.900", "alergenos": ["gluten"]}
+      ]
+    },
+    {
+      "nombre": "Selección Montenegro",
+      "platos": [
+        {"nombre": "Raviolis de asado de tira", "descripcion": "Raviolis rellenos de asado de tira, salsa de queso de cabra, tomate seco, semillas de zapallo caramelizadas y pesto.", "precio": "$16.500", "alergenos": ["gluten", "huevos", "lacteos"]},
+        {"nombre": "Ravioli de zapallo", "descripcion": "Raviolis relleno de zapallo con mantequilla de salvia.", "precio": "$16.500", "alergenos": ["gluten", "huevos", "lacteos"]},
+        {"nombre": "Rigatoni ahumado", "descripcion": "Rigatoni con crema de cerdo ahumada, crocante de pork belly, yema confitada y shitakes.", "precio": "$16.900", "alergenos": ["gluten", "huevos", "lacteos"]},
+        {"nombre": "Linguine con txangurro de jaiba", "descripcion": "Linguine glaseado con txangurro de jaiba.", "precio": "$17.900", "alergenos": ["gluten", "crustaceos"]},
+        {"nombre": "Corvina al Josper", "descripcion": "Corvina a las brasas con puré de coliflor y tartufo, verduras asadas y salsa meunier", "precio": "$18.500", "alergenos": ["pescado", "lacteos"]},
+        {"nombre": "Salmón Teriyaki a las brasas", "descripcion": "Salmón Teriyaki a las brasas, con puré de arvejas, bacon, verduras y edamame salteado.", "precio": "$18.500", "alergenos": ["pescado", "soja"]},
+        {"nombre": "Pork Belly Glaseado", "descripcion": "Pork Belly caramelizado con puré de camote, zanahoria y ají amarillo.", "precio": "$18.900", "alergenos": []},
+        {"nombre": "Pulpo a la parrilla", "descripcion": "Pulpo de Juan Fernández a las brasas con patatas confitadas y fritas, alioli ahumado y mojo de cilantro.", "precio": "$18.900", "alergenos": ["moluscos", "huevos"]},
+        {"nombre": "Pulpo de Juan Fernández a la parrilla con arroz cremoso de tomate asados", "descripcion": "Pulpo de Juan Fernández a la parrilla con arroz cremoso de tomates asados y toque alioli.", "precio": "$19.500", "alergenos": ["moluscos", "huevos"]},
+        {"nombre": "Wagyu del Sur de Chile", "descripcion": "Plateada braseada en su jugo con emulsión de patata y romero, verduritas a la brasa.", "precio": "$21.900", "alergenos": ["lacteos"]}
+      ]
+    },
+    {
+      "nombre": "Brasas & Parrilla",
+      "platos": [
+        {"nombre": "Salmón a las brasas", "descripcion": "Salmón a las brasas lacado en teriyaki, jengibre y albahaca.", "precio": "$15.500", "alergenos": ["pescado", "soja"]},
+        {"nombre": "Corvina a la parrilla", "descripcion": "Corvina a las brasas", "precio": "$16.500", "alergenos": ["pescado"]},
+        {"nombre": "Pork Belly", "descripcion": "Pork Belly crujiente, confitado con lima y cilantro.", "precio": "$16.600", "alergenos": []},
+        {"nombre": "Pulpo de Juan Fernández", "descripcion": "Pulpo de Juan Fernández a la brasas.", "precio": "$17.900", "alergenos": ["moluscos"]},
+        {"nombre": "Medallones de Filete", "descripcion": "Medallones de Filete a las brasas con flor de sal.", "precio": "$18.500", "alergenos": []},
+        {"nombre": "Filete con salsa a la pimienta", "descripcion": "Filete Angus Americano a las brasas con salsa a la pimienta.", "precio": "$19.500", "alergenos": ["lacteos"]},
+        {"nombre": "Entraña Black Angus", "precio": "$27.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Ocasión o Temporada",
+      "platos": [
+        {"nombre": "Arroz a las brasas con cordero", "descripcion": "Arroz a las brasas con Jarrete de cordero de la Patagonia glaseado en su jugo, judías verdes, Shitake y espárragos.", "precio": "$45.000", "alergenos": []},
+        {"nombre": "Tomahawk", "precio": "$65.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Acompañamientos",
+      "platos": [
+        {"nombre": "Ensalada de hojas frescas con vinagreta", "precio": "$4.900", "alergenos": []},
+        {"nombre": "Lechuga a la parrilla con vinagreta y parmesano.", "precio": "$4.900", "alergenos": ["lacteos"]},
+        {"nombre": "Arroz basmati con frutos secos", "precio": "$4.900", "alergenos": ["frutos_secos"]},
+        {"nombre": "Patatas fritas", "descripcion": "Patatas fritas confitadas con hierbas provenzales.", "precio": "$5.500", "alergenos": []},
+        {"nombre": "Coliflor gratinado parmesano", "precio": "$5.500", "alergenos": ["lacteos"]},
+        {"nombre": "Puré de Patatas", "descripcion": "Puré de patatas emulsionado con mantequilla noisette y parmesano gratinado.", "precio": "$5.500", "alergenos": ["lacteos"]},
+        {"nombre": "Verduras a la parrilla", "descripcion": "Verduras de estación a la brasa con vinagreta de miel y balsámico.", "precio": "$5.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Ensaladas",
+      "platos": [
+        {"nombre": "Mediterránea", "descripcion": "Betarraga, naranja, granada, nueces y queso feta con base mix verde.", "precio": "$12.900", "alergenos": ["frutos_secos", "lacteos"]},
+        {"nombre": "César Montenegro", "descripcion": "Corazón de costina a las brasas con parmesano, pollo ahumado y salsa de anchoas.", "precio": "$13.900", "alergenos": ["lacteos", "pescado"]}
+      ]
+    },
+    {
+      "nombre": "Postres",
+      "platos": [
+        {"nombre": "Pavlova Merengue con frutos rojos", "descripcion": "Pavlova Merengue con frutos rojos, espuma de limón con tomillo, y helado de limón.", "precio": "$6.900", "alergenos": ["huevos", "lacteos"]},
+        {"nombre": "Flan de vainilla", "descripcion": "Flan de vainilla tradicional con crema montada y dulce de leche.", "precio": "$6.900", "alergenos": ["lacteos", "huevos"]},
+        {"nombre": "Volcán de chocolate y helado de vainilla", "precio": "$7.900", "alergenos": ["lacteos", "huevos", "gluten"]},
+        {"nombre": "Cremoso de Chocolate Naranja", "descripcion": "Cremoso de chocolate, petazetas, sorbete y confitura de naranja con mousse de manjar.", "precio": "$8.500", "alergenos": ["lacteos", "huevos", "gluten"]}
+      ]
+    },
+    {
+      "nombre": "Piqueos Calientes",
+      "platos": [
+        {"nombre": "Huerquehue Popes", "descripcion": "French fries with beef desmechado, cheddar sauce, acid sauce, chryspy onion, chipotle mayonnaise, ciboulette.", "alergenos": ["lacteos", "huevos", "gluten"]}
+      ]
+    },
+    {
+      "nombre": "Coctelería de Autor",
+      "platos": [
+        {"nombre": "Montenegro Spritz", "descripcion": "Floral y refrescante, licor de sauco y vermouth bianco se combinan con un toque sutil de cereza y acidez brillante.", "precio": "$7.500", "alergenos": []},
+        {"nombre": "La Isla", "descripcion": "Gin beefeater, licor de sauco y de coco, syrup de vainilla y jugo de limón con borde de arena de frutos secos.", "precio": "$8.900", "alergenos": ["frutos_secos"]},
+        {"nombre": "After Miles", "descripcion": "Whisky Ballantines , Vermut Rosso macerado en café, licor de maracuyá Licor 43, espuma de maracuyá y café.", "precio": "$8.900", "alergenos": []},
+        {"nombre": "Luz de cumbre", "descripcion": "Brillante y cítrico. Pisco, vermouth bianco y kaffir lime coronados con tónica.", "precio": "$8.900", "alergenos": []},
+        {"nombre": "Niebla", "descripcion": "Sedoso y envolvente. Ron Havana blanco, lichi y plátano con sésamo, rosas y un sutil perfume de absenta.", "precio": "$8.900", "alergenos": []},
+        {"nombre": "Latido (Worldclass Cup)", "descripcion": "Johnnie Walker Black Label, Vermut de higos, huesillo ahumado y granada.", "precio": "$9.500", "alergenos": []},
+        {"nombre": "Green Velvet", "descripcion": "Don Julio Silver, soju de damasco , cítricos y tónica. Fresco y vibrante.", "precio": "$9.500", "alergenos": []},
+        {"nombre": "The Martini Experience", "descripcion": "Una invitación a descubrir cuatro versiones de un clásico, en una sola experiencia.", "precio": "$25.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Martinis Montenegro",
+      "platos": [
+        {"nombre": "Espresso Martini", "descripcion": "Vodka Absolut, licor de café y café espresso.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Olive Martini", "descripcion": "Gin con fatwash de aceitunas y vermut dry.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "French Martini", "descripcion": "Vodka Absolut, licor de frambuesa, licor de maracuyá y jugo de piña.", "precio": "$8.500", "alergenos": []},
+        {"nombre": "Salty Caramel Espresso Martini", "descripcion": "Vodka Absolut, kalua, café espresso y syrup salty caramel.", "precio": "$8.500", "alergenos": []},
+        {"nombre": "Tiramisú Martini", "descripcion": "Vodka Ciroc, licor de café, café espresso y cordial de tiramisú.", "precio": "$9.500", "alergenos": ["lacteos"]},
+        {"nombre": "The Martini Experience", "descripcion": "Una invitación a descubrir cuatro versiones de un clásico.", "precio": "$25.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Mocktail de Autor",
+      "platos": [
+        {"nombre": "Cumbre", "descripcion": "Burbujas finas y frescura cítrica que recuerdan el aire fino de la cima. Sin alcohol.", "precio": "$5.900", "alergenos": []},
+        {"nombre": "Vértice", "descripcion": "Jugoso y vibrante, donde la sandía madura se encuentra con el carácter floral del hibiscus.", "precio": "$6.500", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Spritz",
+      "platos": [
+        {"nombre": "Ramazzotti Spritz", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Aperol Spritz", "precio": "$6.900", "alergenos": []},
+        {"nombre": "St. Germain Spritz", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Chambord Spritz", "precio": "$7.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Sour",
+      "platos": [
+        {"nombre": "Sour Frozen", "descripcion": "Pisco transparente, jugo de limón sutil y syrup.", "precio": "$5.900", "alergenos": []},
+        {"nombre": "Chardonnay Sour", "descripcion": "Vino Chardonnay, jugo de limón sutil y syrup.", "precio": "$5.900", "alergenos": []},
+        {"nombre": "Sour Montenegro", "descripcion": "Pisco Mistral cristalino, jugo de limón sutil y syrup.", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Whisky Sour", "descripcion": "Whisky Ballantines Finest, jugo de limón, syrup simple y albúmina.", "precio": "$6.500", "alergenos": ["huevos"]},
+        {"nombre": "Sour Peruano", "descripcion": "Destilado de uva de Brasil, jugo de limón sutil y syrup.", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Amaretto Sour", "descripcion": "Disaronno , jugo de limón sutil y syrup.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Sour Espiritu de los andes Premium", "descripcion": "Pisco Espíritu de los Andes transparente, jugo de limón sutil y syrup.", "precio": "$8.500", "alergenos": []},
+        {"nombre": "Sour Frozen Catedral", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Sour Peruano Catedral", "precio": "$11.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Coctelería Clásica",
+      "platos": [
+        {"nombre": "Maithai", "descripcion": "Ron Havana blanco, licor de Banana, licor de Naranja, horchata y jugo de limón.", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Americano", "descripcion": "Vermut Rosso, campari y agua con gas.", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Clover Club", "descripcion": "Gin Beefeater, syrup de hibiscus, jugo de limón y albúmina.", "precio": "$6.500", "alergenos": ["huevos"]},
+        {"nombre": "Rob Roy", "descripcion": "Whisky Ballantines Finest, vermut rosso y orange bitter.", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Penicillin", "descripcion": "Whisky Ballantines Finest, jugo de limón, aguamiel y jugo de jengibre.", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Sangría", "descripcion": "Vino Tinto, licor de naranja, Syrup simple y tónica.", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Mito", "descripcion": "Vermut Rosso y campari.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Margarita", "descripcion": "Tequila Olmeca Blanco, licor de naranja y jugo de limón.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Paloma", "descripcion": "Tequila Reposado, jugo de pomelo y soda de pomelo.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Rusty Nail", "descripcion": "Whisky Ballantines finest y drambuie.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Hanky Panky", "descripcion": "Gin Beefeater, vermut rosso y fernet.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Manhathan", "descripcion": "Bourbon, vermut rosso y angostura bitter.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Daiquiri", "descripcion": "Ron Havana Blanco, licor de naranja, syrup simple y jugo de limón.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Caipirinha", "descripcion": "Cachaca, jugo de limón y syrup simple.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Caipiroska", "descripcion": "Vodka Absolut, jugo de limón y syrup simple.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Caipirisima", "descripcion": "Ron Havana Dorado, jugo de limón y syrup simple.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Tom Collins", "descripcion": "Gin Beefeater, jugo de limón, syrup simple y top agua con gas.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "John Collins", "descripcion": "Whisky Ballantines Finest, jugo de limón, syrup simple y top agua con gas.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Bobby Burns", "descripcion": "Whisky Ballantines Finest, vermut Rosso y licor de hierbas.", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Negroni", "descripcion": "Gin Beefeater, vermut rosso y campari.", "precio": "$7.500", "alergenos": []},
+        {"nombre": "Vesper Martini", "descripcion": "Gin Beefeater, vodka y vermut dry.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Boulevardier", "descripcion": "Bourbon, vermut rosso y campari.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Highnoon", "descripcion": "Mezcal, tequila olmeca blanco, campari, licor de naranja y jugo de pomelo.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Cynar Julep", "descripcion": "Cynar, jugo de pomelo y hojas de menta.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Old Fashioned", "descripcion": "Bourbon, simple syrup y angostura bitter.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Moscow Mule", "descripcion": "Vodka Absolut, jugo de Limón y ginger beer.", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Margarita Don Julio", "descripcion": "Don Julio Blanco, licor de naranja y jugo de limón", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Paloma Don Julio", "descripcion": "Don Julio Reposado, jugo de pomelo, jugo de limón y soda de pomelo.", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Moscow Mule Grey Goose", "precio": "$12.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Pisco",
+      "platos": [
+        {"nombre": "Mistral 35", "precio": "$5.900", "alergenos": []},
+        {"nombre": "Espíritu de los andes", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Mistral 40", "precio": "$6.900", "alergenos": []},
+        {"nombre": "El Gobernador", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Mistral Honey", "precio": "$7.500", "alergenos": []},
+        {"nombre": "Mistral Apple", "precio": "$7.500", "alergenos": []},
+        {"nombre": "Mistral Cristalino", "precio": "$7.500", "alergenos": []},
+        {"nombre": "El Gobernador Especial 40", "precio": "$7.500", "alergenos": []},
+        {"nombre": "Mistral Nobel 40", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Mistral Gran Nobel", "precio": "$12.900", "alergenos": []},
+        {"nombre": "Waqar", "precio": "$12.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Gin",
+      "platos": [
+        {"nombre": "Beefeater", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Tanqueray", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Tropical Gin", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Bombay", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Beefeater 24", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Malfy Original", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Malfy Pomelo", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Hendricks", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Tanqueray Ten", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Monkey 47", "precio": "$12.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Vodka",
+      "platos": [
+        {"nombre": "Absolut", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Absolut Variedades", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Ciroc", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Grey Goose", "precio": "$9.900", "alergenos": []},
+        {"nombre": "Belvedere", "precio": "$9.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Whisky",
+      "platos": [
+        {"nombre": "Ballantines wild", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Ballantines sunshine", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Jim Bean", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Ballantines 7 años", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Jack Daniel N7", "precio": "$8.500", "alergenos": []},
+        {"nombre": "Jack Daniels Fire", "precio": "$8.900", "alergenos": []},
+        {"nombre": "Jack Daniel’s Honey", "precio": "$8.900", "alergenos": []},
+        {"nombre": "Jack Daniels Apple", "precio": "$8.900", "alergenos": []},
+        {"nombre": "Johnnie Walker Black Label", "precio": "$9.500", "alergenos": []},
+        {"nombre": "Chivas 12", "precio": "$9.500", "alergenos": []},
+        {"nombre": "Glenmorangie 10", "precio": "$12.900", "alergenos": []},
+        {"nombre": "Johnnie Walker Gold Reserve", "precio": "$14.900", "alergenos": []},
+        {"nombre": "Chivas 18", "precio": "$14.900", "alergenos": []},
+        {"nombre": "Macallan 12", "precio": "$19.900", "alergenos": []},
+        {"nombre": "Johnnie Walker Blue Label", "precio": "$49.500", "alergenos": []},
+        {"nombre": "Macallan 18", "precio": "$49.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Tequila",
+      "platos": [
+        {"nombre": "Olmeca Blanco", "precio": "$4.900", "alergenos": []},
+        {"nombre": "Avion Silver", "precio": "$8.900", "alergenos": []},
+        {"nombre": "1800 Silver", "precio": "$8.900", "alergenos": []},
+        {"nombre": "Casa Maia", "precio": "$9.900", "alergenos": []},
+        {"nombre": "1800 Cristalino", "precio": "$10.900", "alergenos": []},
+        {"nombre": "Don Julio Silver", "precio": "$11.500", "alergenos": []},
+        {"nombre": "Don Julio Reposado", "precio": "$11.900", "alergenos": []},
+        {"nombre": "Don julio 70", "precio": "$15.900", "alergenos": []},
+        {"nombre": "Don Julio 1942", "precio": "$29.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Ron",
+      "platos": [
+        {"nombre": "Havana 3 Años", "precio": "$5.900", "alergenos": []},
+        {"nombre": "Havana Añejo", "precio": "$6.500", "alergenos": []},
+        {"nombre": "Bacardi 8", "precio": "$7.900", "alergenos": []},
+        {"nombre": "Havana 7", "precio": "$7.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Fernet",
+      "platos": [
+        {"nombre": "Fernet Branca", "precio": "$6.500", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Cerveza",
+      "platos": [
+        {"nombre": "Heineken zero", "precio": "$4.500", "alergenos": ["gluten"]},
+        {"nombre": "Asahi", "precio": "$4.500", "alergenos": ["gluten"]},
+        {"nombre": "Schop Heineken", "precio": "$4.900", "alergenos": ["gluten"]}
+      ]
+    },
+    {
+      "nombre": "Jugos",
+      "platos": [
+        {"nombre": "Jugo de piña", "precio": "$3.900", "alergenos": []},
+        {"nombre": "Jugo de mango", "precio": "$3.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Bebidas",
+      "platos": [
+        {"nombre": "Bebidas", "precio": "$2.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Red Bull",
+      "platos": [
+        {"nombre": "Red Bull", "precio": "$3.500", "alergenos": []},
+        {"nombre": "Red Bull Sugar free", "precio": "$3.500", "alergenos": []},
+        {"nombre": "Red Bull Yellow edition", "precio": "$3.500", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Aguas",
+      "platos": [
+        {"nombre": "Agua Mineral con gas", "precio": "$2.900", "alergenos": []},
+        {"nombre": "Agua Mineral sin gas", "precio": "$2.900", "alergenos": []},
+        {"nombre": "Thomas Henry Variedades", "precio": "$2.900", "alergenos": []},
+        {"nombre": "San Pellegrino Ginger Beer", "precio": "$3.900", "alergenos": []},
+        {"nombre": "San Pellegrino Tónica", "precio": "$3.900", "alergenos": []},
+        {"nombre": "Aqua Panna", "precio": "$4.900", "alergenos": []},
+        {"nombre": "San Pellegrino 505 ML", "precio": "$4.900", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Cafetería",
+      "platos": [
+        {"nombre": "Espresso", "precio": "$2.900", "alergenos": []},
+        {"nombre": "Espresso doble", "precio": "$3.200", "alergenos": []},
+        {"nombre": "Americano", "precio": "$3.200", "alergenos": []},
+        {"nombre": "Capuccino", "precio": "$3.500", "alergenos": ["lacteos"]},
+        {"nombre": "Cortado", "precio": "$3.500", "alergenos": ["lacteos"]},
+        {"nombre": "Latte", "precio": "$3.800", "alergenos": ["lacteos"]}
+      ]
+    },
+    {
+      "nombre": "Té e Infusiones",
+      "platos": [
+        {"nombre": "Infusiones", "precio": "$3.500", "alergenos": []},
+        {"nombre": "Té Lipton Premium", "precio": "$4.200", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Sauvignon Blanc",
+      "platos": [
+        {"nombre": "Cremaschi Furlotti Reserva Loncomilla 2025", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Calcu", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Secreto de Viu Manent", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Casa Silva Cool Coast", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Chamán Gran Reserva", "precio": "$21.000", "alergenos": []},
+        {"nombre": "In Situ", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Casa Silva Lago Ranco", "precio": "$22.000", "alergenos": []},
+        {"nombre": "Montes Outer Limits", "precio": "$22.000", "alergenos": []},
+        {"nombre": "Little Quino", "precio": "$23.000", "alergenos": []},
+        {"nombre": "Casa Marín Cartagena", "precio": "$24.000", "alergenos": []},
+        {"nombre": "Matetic EQ Coastal", "precio": "$24.000", "alergenos": []},
+        {"nombre": "Grey", "precio": "$25.000", "alergenos": []},
+        {"nombre": "Granito Semillon J.Bouchon 2023", "precio": "$33.000", "alergenos": []},
+        {"nombre": "Terrunyo", "precio": "$42.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Sauvignon Gris",
+      "platos": [
+        {"nombre": "TH Undurraga", "precio": "$24.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Chardonnay",
+      "platos": [
+        {"nombre": "Arboleda", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Santa Ema Gran Reserva", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Sinzero <0,5% Vino desacoholizado 2024", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Luis Felipe Edwards", "precio": "$23.000", "alergenos": []},
+        {"nombre": "TH Chardonay Undurraga 2024", "precio": "$24.000", "alergenos": []},
+        {"nombre": "Montes Alpha", "precio": "$25.000", "alergenos": []},
+        {"nombre": "Talinay", "precio": "$26.000", "alergenos": []},
+        {"nombre": "Casa Silva Cool Coast", "precio": "$28.000", "alergenos": []},
+        {"nombre": "Calyptra", "precio": "$33.000", "alergenos": []},
+        {"nombre": "Amelia", "precio": "$50.000", "alergenos": []},
+        {"nombre": "Ventolera", "precio": "$120.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Carmenere",
+      "platos": [
+        {"nombre": "Th Undurraga (Peumo, 2024)", "precio": "$25.000", "alergenos": []},
+        {"nombre": "In Situ", "precio": "$27.000", "alergenos": []},
+        {"nombre": "Extinto (Valle del Cachapoal, 2024)", "precio": "$27.500", "alergenos": []},
+        {"nombre": "Matetic Corralillo Carmenere", "precio": "$28.000", "alergenos": []},
+        {"nombre": "Pérez Cruz Edición Limitada", "precio": "$30.000", "alergenos": []},
+        {"nombre": "VIK ‘A’ Carmenere", "precio": "$33.000", "alergenos": []},
+        {"nombre": "Founder Undurraga 2023", "precio": "$37.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Pinot Noir",
+      "platos": [
+        {"nombre": "Casa Silva Lago Ranco", "precio": "$22.000", "alergenos": []},
+        {"nombre": "Casa Marin", "precio": "$32.000", "alergenos": []},
+        {"nombre": "Calyptra Gran Pinot", "precio": "$33.000", "alergenos": []},
+        {"nombre": "Amayna", "precio": "$33.000", "alergenos": []},
+        {"nombre": "Tabali Talinay", "precio": "$36.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Cabernet Sauvignon",
+      "platos": [
+        {"nombre": "Punti Ferrer Gran Reserva", "precio": "$20.000", "alergenos": []},
+        {"nombre": "Casa Silva Gran Terroir de Los Andes", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Sinzero <0,5% Vino desalcoholizado 2023", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Volcanes de Chile Maipo 2021", "precio": "$22.000", "alergenos": []},
+        {"nombre": "Santa Ema Gran Reserva", "precio": "$22.000", "alergenos": []},
+        {"nombre": "Marqués de Casa Concha", "precio": "$23.000", "alergenos": []},
+        {"nombre": "Montes Alpha", "precio": "$25.000", "alergenos": []},
+        {"nombre": "1903", "precio": "$32.000", "alergenos": []},
+        {"nombre": "VIK ‘A’ Cabernet Sauvignon Nouveau", "precio": "$33.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Merlot",
+      "platos": [
+        {"nombre": "Casa Silva Gran Terroir", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Calyptra Gran Merlot", "precio": "$33.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Ensamblaje",
+      "platos": [
+        {"nombre": "Cremaschi Furlotti Primitivo", "precio": "$24.000", "alergenos": []},
+        {"nombre": "Cremaschi Furlotti Carignan", "precio": "$24.000", "alergenos": []},
+        {"nombre": "Cremaschi Furlottu Garnacha", "precio": "$24.000", "alergenos": []},
+        {"nombre": "Cremaschi Furlottu Nebbiolo 2019", "precio": "$24.000", "alergenos": []},
+        {"nombre": "Make Make (Tempranillo, Mourvedre y Garnacha)", "precio": "$60.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Espumante & Champagne",
+      "platos": [
+        {"nombre": "Undurraga Extra Brut", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Sinzero <0,5% Sin Alcohol", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Casa Silva Fervor Colchagua Costa Brut", "precio": "$22.000", "alergenos": []},
+        {"nombre": "Montes Lúmina", "precio": "$25.000", "alergenos": []},
+        {"nombre": "Titillum (Método tradicional)", "precio": "$29.000", "alergenos": []},
+        {"nombre": "Casa Silva Fervor Lago Ranco Extra Brut", "precio": "$35.000", "alergenos": []},
+        {"nombre": "Tatié Brut (Método tradicional, Limarí.)", "precio": "$58.000", "alergenos": []},
+        {"nombre": "Moët & Chandon", "precio": "$100.000", "alergenos": []},
+        {"nombre": "Laurent Perrier Champagne", "precio": "$110.000", "alergenos": []},
+        {"nombre": "Veuve Clicquot", "precio": "$130.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Rosé",
+      "platos": [
+        {"nombre": "Chaman Rose", "precio": "$21.000", "alergenos": []},
+        {"nombre": "Tais Emiliana", "precio": "$23.000", "alergenos": []},
+        {"nombre": "López Pangue", "precio": "$27.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Grandes Vinos",
+      "platos": [
+        {"nombre": "La Piu Belle (VIK)", "precio": "$110.000", "alergenos": []},
+        {"nombre": "Altazor", "precio": "$120.000", "alergenos": []},
+        {"nombre": "Zahir 2016", "precio": "$140.000", "alergenos": []},
+        {"nombre": "EPU Cabernet", "precio": "$150.000", "alergenos": []},
+        {"nombre": "Don Melchor", "precio": "$300.000", "alergenos": []}
+      ]
+    },
+    {
+      "nombre": "Vinos por Copa",
+      "platos": [
+        {"nombre": "Bisquertt La Joya Carmenere", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Calcu Sauvignon Blanc", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Punti Ferrer Cabernet Sauvignon", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Santa Ema Gran Reserva Merlot", "precio": "$6.900", "alergenos": []},
+        {"nombre": "Amayna Pinot Noir", "precio": "$9.000", "alergenos": []}
+      ]
+    }
+  ]
+}
